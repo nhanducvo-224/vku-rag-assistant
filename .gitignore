@@ -1,0 +1,34 @@
+﻿# Bảo mật & Biến môi trường
+.env
+.env.*
+!.env.example
+
+# Môi trường Python & Cache
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Frontend Node.js & Build
+frontend/node_modules/
+frontend/dist/
+
+# Dữ liệu nhị phân, file thô nặng & CSDL người dùng
+data/raw/
+data/raw_archive/
+data/processed/
+data/processed_archive/
+data/chroma_db/
+data/app.db
+data/courses.db
+*.sqlite3
+*.db
+.cache/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

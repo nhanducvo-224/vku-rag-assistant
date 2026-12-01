@@ -1,0 +1,30 @@
+# Core LLM & Embedding (Google GenAI SDK)
+google-genai>=1.0.0
+python-dotenv>=1.0.0
+
+# Vector Store & Hybrid Retrieval
+chromadb>=1.0.0
+rank-bm25>=0.2.2
+
+# Document Parsing (PDF & DOCX)
+pymupdf>=1.24.0
+pymupdf4llm>=0.0.17
+python-docx>=1.1.0
+
+# CLI / Utilities
+rich>=13.0.0
+tabulate>=0.9.0
+
+# Backend Web API
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+
+# Application DB & Authentication (Chặng 5B-App)
+sqlalchemy>=2.0.0
+PyJWT>=2.9.0
+bcrypt>=4.2.0
+email-validator>=2.2.0
+
+# Web Crawler (Chặng 5C)
+requests>=2.32.0
+beautifulsoup4>=4.12.0
