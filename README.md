@@ -153,12 +153,3 @@ Hệ thống đã được kiểm chứng qua 4 bộ kiểm thử tự động v
 | `test_app_5b.py` (Auth JWT, Guest, Multi-turn) | **6/6 PASS** | Xác thực JWT, tách biệt `app.db` với `courses.db`, viết lại câu hỏi nối tiếp chính xác[cite: 18]. |
 | **Latency: Câu chào hỏi (`Chitchat Fast-path`)** | **0.000s** | Bỏ qua RAG & Embedding, 0 nguồn nhiễu[cite: 18]. |
 | **Latency: Truy vấn quy chế (`Hybrid RAG`)** | **2.394s** | Thời gian xuất hiện token đầu tiên (TTFT): `0.960s` trên 1.297 chunks[cite: 18]. |
-
----
-
-## 👨‍💻 Tác giả & Thông tin học phần
-
-* **Sinh viên thực hiện:** Võ Đức Nhân — Mã sinh viên: `24IT188`[cite: 18]
-* **Lớp / Chuyên ngành:** `24SE1` — Trí tuệ nhân tạo[cite: 18]
-* **Học phần:** Đồ án Cơ sở 4 — Khoa Khoa học Máy tính, Trường Đại học CNTT&TT Việt – Hàn (VKU)[cite: 18]
-* **Giảng viên hướng dẫn:** Th.S Trịnh Thị Ngọc Linh[cite: 18]
